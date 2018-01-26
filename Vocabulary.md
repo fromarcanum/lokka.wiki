@@ -91,11 +91,5 @@
 | haba |  | writing pad |
 | mo |  | work |
 | mo'ta |  | to work |
-| talan'mo |  | a kind of job, where are man, who payed for and your client is a different people |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| talan'mo |  | a kind of job, where are a human, who payed for the job and your client is a different people |
+| gera |  | struggle |
