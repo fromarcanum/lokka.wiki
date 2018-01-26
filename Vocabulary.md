@@ -11,7 +11,7 @@
 | ani | [a:ni] | dream |
 | maar | [mʌʌr] | enemy |
 | aro | [a:rɔɪ] | anything in common |
-| aroshi | [a:rɔɪʃi] | link |
+| aro'shi | [a:rɔɪʃi] | link |
 | au | [ʌʊ] | eye |
 | afar ... | [a:fa:r] | for the ... |
 | ash | [a:ʃ] | one |
@@ -19,10 +19,39 @@
 | bin | [bin] | I |
 | blog | [blɔɪg] | blood |
 | bon'ta | [bɔɪnta] | to pour |
-| bonmus | [bɔɪnmʊs] | new |
-| bu | [bʊ] | ты |
+| bon'mus | [bɔɪnmʊs] | new |
+| bu | [bʊ] | you |
 | vadok | [vʌdɔɪk] | death |
 | var | [vʌr] | wish |
+| gero | [girɔɪ] | hero |
+| git | [git] | all |
+| gog | [gɔɪg] | width |
+| gore | [gɔɪræ] | combat partner (male) |
+| dan | [da:n] | thou |
+| daul | [da:ʊl]] | drum |
+| zi'mus |  | black |
+| ishtar |  | capital |
+| kala |  | castle |
+| kalgak |  | horse |
+| kana |  | coast |
+| kao |  | chaos |
+| kato |  | claw |
+| ki |  | but |
+| kit |  | book |
+| kit'gur |  | library |
+| koe |  | combat partner (female) |
+| lin'ta |  | to grow |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
