@@ -41,23 +41,23 @@
 | kit'gur |  | library |
 | koe |  | combat partner (female) |
 | lin'ta |  | to grow |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| lok |  | song |
+| lul |  | flower |
+| lufut |  | war |
+| mabas |  | after |
+| made |  | success |
+| mah |  | dust |
+| mikog |  | treatment |
+| me |  | name |
+| nada |  | now |
+| nan'ta |  | to go |
+| narri |  | can not |
+| nia |  | a life |
+| nio |  | another |
+| nove |  | touching |
+| ovo [+infin] |  | so as to do |
+| ozani |  | time |
+| onu |  | ancient |
 |  |  |  |
 |  |  |  |
 |  |  |  |
