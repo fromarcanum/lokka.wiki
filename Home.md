@@ -4,4 +4,4 @@ Lok'ka is a constructed language, which i developing since 2011. I have learned 
 
 [Vocabulary (Lok'ka - English)](https://github.com/fromarcanum/lokka/wiki/Vocabulary), based on [IPA](http://www.antimoon.com/how/pronunc-soundsipa.htm)
 
-[Lok'ka grammar on Russian language](https://github.com/fromarcanum/lokka/wiki/Grammar_RU)
+[Lok'ka grammar (Russian version)](https://github.com/fromarcanum/lokka/wiki/Grammar_RU)
