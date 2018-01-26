@@ -5,7 +5,6 @@
 | ado | [ɑ:dɔɪ] | which |
 | al | [a:l] | plain |
 | ama | [a:ma:] | where |
-| amor | [a:mɔɪr] | who |
 | ana | [a:na:] | river |
 | ang | [a:ng] | steel |
 | ani | [a:ni] | dream |
@@ -58,14 +57,41 @@
 | ovo [+infin] |  | so as to do |
 | ozani |  | time |
 | onu |  | ancient |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| pak |  | sand |
+| pola |  | writing |
+| raaz! |  | (usage): guys! |
+| run |  | place |
+| rig'ta |  | to swimming |
+| rug |  | conversation, speaking |
+| sai |  | knowledge |
+| simor |  | hunting |
+| simor'kin |  | hunter |
+| sin |  | deal |
+| snaga |  | slave |
+| ta |  | what |
+| tor |  | sleeping, dream |
+| tos |  | bag |
+| tuf |  | a main part of a group |
+| tchar |  | sword |
+| tem |  | copper |
+| una |  | women |
+| hom |  | ass |
+| sha |  | who |
+| sho |  | leaf |
+| shush |  | drug, stuff |
+| ezmara |  | anger |
+| toa |  | defender, keeper |
+| log |  | plaza |
+| nar |  | no, not |
+| ra |  | yes |
+| ava'ta |  | to give |
+| omo |  | new |
+| irih'ta |  | to call for |
+| tao |  | clothes |
+| haba |  | writing pad |
+| mo |  | work |
+| mo'ta |  | to work |
+| talan'mo |  | a kind of job, where are man, who payed for and your client is a different people |
 |  |  |  |
 |  |  |  |
 |  |  |  |
