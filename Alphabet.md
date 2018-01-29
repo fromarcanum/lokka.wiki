@@ -8,4 +8,4 @@ Pronounce icons based on IPA and links:
 
 [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page)
 
-[Alphabet](https://github.com/fromarcanum/lokka/blob/master/lokkaabc.jpg)
+![Alphabet](https://github.com/fromarcanum/lokka/blob/master/lokkaabc.jpg)
