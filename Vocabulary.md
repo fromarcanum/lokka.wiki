@@ -98,8 +98,8 @@
 | re |  | more |
 | kuru |  | less |
 | oho |  | awakening |
-| ochi |  | search |
-|  |  |  |
-|  |  |  |
+| or |  | search |
+| aska |  | guard |
+| china |  | perhaps |
 |  |  |  |
 |  |  |  |
