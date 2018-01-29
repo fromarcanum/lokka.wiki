@@ -9,3 +9,9 @@ Pronounce icons based on IPA and links:
 [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page)
 
 ![Alphabet](https://github.com/fromarcanum/lokka/blob/master/lokkaabc.jpg)
+
+More information about how writing letters and how they should be pronounced:
+
+[List1](https://github.com/fromarcanum/lokka/blob/master/notes/IMG_0013.JPG)
+
+[List2](https://github.com/fromarcanum/lokka/blob/master/notes/IMG_0014.JPG)
