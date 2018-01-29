@@ -10,4 +10,4 @@ Thesaurus:
 [ka](https://github.com/fromarcanum/lokka/blob/master/notes/dn3.JPG)
 [kaan](https://github.com/fromarcanum/lokka/blob/master/notes/dn4.JPG)
 [koe/gore](https://github.com/fromarcanum/lokka/blob/master/notes/dn5.JPG)
-[afar horde!](https://github.com/fromarcanum/lokka/blob/master/notes/dn6.JPG)
+[afar hord!](https://github.com/fromarcanum/lokka/blob/master/notes/dn6.JPG)
