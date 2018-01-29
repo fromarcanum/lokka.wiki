@@ -2,7 +2,9 @@ Welcome to the Lok'Ka wiki!
 
 ![](https://github.com/fromarcanum/lokka/blob/master/notes/lokkalogosmall.JPG)
 
-Lok'ka is a constructed language, which I developing since 2011. I have learned a lot of new things about psycholinguistics and now I want to share my project. Maybe it can be usefull for anyone else. I translated some of documents into English, but some pages is still available in Russian only.
+Lok'ka is a constructed language, which I developing since 2011.
+
+I decided to share my project and translated some of documents into English, but some pages is still available in Russian only.
 
 [Introduction [Russian version]](https://github.com/fromarcanum/lokka/wiki/Info)
 
