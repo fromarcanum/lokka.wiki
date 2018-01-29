@@ -1,5 +1,7 @@
 Lok'ka alphabet.
 
+In process of creating Lok'ka i had been inspired by English, Russian and Azerbaijan (&Turkish) languages. There are a couple letters that can be unfamiliar for english-speaking people. I tried to give the maximum information about letters and pronounce in this topic.
+
 Pronounce icons based on IPA and links:
 
 [Turkish](https://www.omniglot.com/writing/turkish.htm)
