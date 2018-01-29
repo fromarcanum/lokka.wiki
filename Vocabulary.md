@@ -97,6 +97,9 @@
 | sai'ta |  | to know |
 | re |  | more |
 | kuru |  | less |
+| oho |  | awakening |
+| ochi |  | search |
+|  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
