@@ -14,6 +14,6 @@ Lok'ka is a constructed language, which I developing since 2011. I have learned 
 
 [Lok'ka grammar [Russian version]](https://github.com/fromarcanum/lokka/wiki/Grammar_RU)
 
-[About digits (English version)](https://github.com/fromarcanum/lokka/wiki/Digits)
+[About digits [English version]](https://github.com/fromarcanum/lokka/wiki/Digits)
 
 [Misc](https://github.com/fromarcanum/lokka/wiki/Misc.)
