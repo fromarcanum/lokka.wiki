@@ -1,6 +1,6 @@
 Welcome to the Lok'Ka wiki!
 
-Lok'ka is a constructed language, which i developing since 2011. I have learned a lot of new things about psycholinguistics and now I want to share my project. Maybe it can be usefull for anyone else.
+Lok'ka is a constructed language, which i developing since 2011. I have learned a lot of new things about psycholinguistics and now I want to share my project. Maybe it can be usefull for anyone else. I translated some of documents into English, but some pages is still available in Russian only.
 
 [Vocabulary (Lok'ka - English)](https://github.com/fromarcanum/lokka/wiki/Vocabulary), based on [IPA](http://www.antimoon.com/how/pronunc-soundsipa.htm)
 
