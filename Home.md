@@ -7,3 +7,5 @@ Lok'ka is a constructed language, which i developing since 2011. I have learned 
 [Lok'ka grammar (Russian version)](https://github.com/fromarcanum/lokka/wiki/Grammar_RU)
 
 [Alphabet](https://github.com/fromarcanum/lokka/wiki/Alphabet)
+
+[Lexis (rus)](https://github.com/fromarcanum/lokka/wiki/Lexis)
