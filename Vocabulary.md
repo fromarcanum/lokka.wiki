@@ -93,3 +93,10 @@
 | mo'ta |  | to work |
 | talan'mo |  | a kind of job, where are a human, who payed for the job and your client is a different people |
 | gera |  | struggle |
+| sai | [sa:i] | knowledge |
+| sai'ta |  | to know |
+| re |  | more |
+| kuru |  | less |
+|  |  |  |
+|  |  |  |
+|  |  |  |
